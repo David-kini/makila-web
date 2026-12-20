@@ -8,7 +8,7 @@ module.exports = async (req, res) => {
   try {
     const r = await fetch(url + '/rest/v1/rpc/' + fonction, {
       method: 'POST',
-      headers: { apikey: cle, 'Content-Type': 'application/json' },
+      headers: Object.assign({ apikey: cle, 'Content-Type': 'application/json' }, cle.indexOf('eyJ') === 0 ? { Authorization: 'Bearer ' + cle } : {}),
       body: '{}'
     });
     if (!r.ok) return res.status(502).json({ erreur: 'compteur indisponible', code: r.status });
