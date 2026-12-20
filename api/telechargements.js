@@ -11,10 +11,10 @@ module.exports = async (req, res) => {
       headers: Object.assign({ apikey: cle, 'Content-Type': 'application/json' }, cle.indexOf('eyJ') === 0 ? { Authorization: 'Bearer ' + cle } : {}),
       body: '{}'
     });
-    if (!r.ok) return res.status(502).json({ erreur: 'compteur indisponible', code: r.status, corps: (await r.text()).slice(0, 200) });
+    if (!r.ok) return res.status(502).json({ erreur: 'compteur indisponible' });
     const total = Number(await r.json());
     return res.status(200).json({ total });
   } catch (e) {
-    return res.status(502).json({ erreur: 'compteur indisponible', detail: String(e && e.message) });
+    return res.status(502).json({ erreur: 'compteur indisponible' });
   }
 };
