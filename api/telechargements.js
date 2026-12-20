@@ -11,7 +11,7 @@ module.exports = async (req, res) => {
       headers: Object.assign({ apikey: cle, 'Content-Type': 'application/json' }, cle.indexOf('eyJ') === 0 ? { Authorization: 'Bearer ' + cle } : {}),
       body: '{}'
     });
-    if (!r.ok) return res.status(502).json({ erreur: 'compteur indisponible', code: r.status });
+    if (!r.ok) return res.status(502).json({ erreur: 'compteur indisponible', code: r.status, l: cle.length, p: cle.slice(0, 6), u: url });
     const total = Number(await r.json());
     return res.status(200).json({ total });
   } catch (e) {
