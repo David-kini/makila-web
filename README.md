@@ -1,7 +1,7 @@
 # MAKILA — site de téléchargement
 
 Site statique de présentation et de téléchargement de MAKILA, jeu PSP / PPSSPP créé par David Kini.
-Le jeu compilé est dans `telechargement/MAKILA_PSP.zip` (aucun code source). Vercel publie le site tel quel.
+Les versions compilées du jeu sont dans `telechargement/` ; la plus récente est `MAKILA_PSP_2026-12-24.zip` (aucun code source). Vercel publie le site tel quel.
 
 ## Publier une nouvelle version du jeu
 

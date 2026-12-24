@@ -66,6 +66,9 @@ figure{margin:0}
 .grille figcaption{font:14px/1.4 var(--sans);color:var(--doux);margin-top:8px}
 .deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 40px}
 
+@media(min-width:600px){.missions{columns:2;column-gap:40px}}
+.missions li{break-inside:avoid}
+
 /* Versions */
 main .versions{max-width:none;list-style:none;padding:0;margin:0 0 18px;border:1px solid var(--trait);border-radius:3px}
 .versions li{display:grid;gap:14px;margin:0;padding:20px;border-top:1px solid var(--trait)}
@@ -87,7 +90,7 @@ footer{border-top:1px solid var(--trait);padding:26px 0 calc(26px + env(safe-are
 <div class="hero" id="haut"><div class="c">
 <img src="images/affiche.jpg" width="900" height="600" alt="Affiche : Guerre à l'est de la RDC">
 <div><h1>MAKILA</h1><p class="sous">L'Est n'oublie pas</p>
-<div class="actions"><a class="btn" href="telechargement/MAKILA_PSP.zip" download>Télécharger le jeu (63 Mo)</a><a class="btn second" href="#telecharger">Autres versions</a></div>
+<div class="actions"><a class="btn" href="telechargement/MAKILA_PSP_2026-12-24.zip" download>Télécharger le jeu (87 Mo)</a><a class="btn second" href="#telecharger">Autres versions</a></div>
 <p class="note">Version d'essai pour PSP et PPSSPP<span class="nb" hidden> · <b data-total>0</b> téléchargements</span></p></div>
 </div></div>
 
@@ -95,21 +98,32 @@ footer{border-top:1px solid var(--trait);padding:26px 0 calc(26px + env(safe-are
 <section id="jeu"><h2>Le jeu</h2>
 <p>MAKILA est un jeu de tir à la première personne pour PSP, qui se joue aussi sur téléphone ou ordinateur avec l'émulateur PPSSPP. Il s'inspire de la guerre à l'est de la République démocratique du Congo et veut faire en sorte que ces événements ne soient pas oubliés.</p>
 <p>Vous incarnez Patrick, un civil congolais qui se bat pour défendre les siens. Les missions se jouent dans des villages inventés, placés dans la région du Nord-Kivu.</p>
+<h3>Les 13 missions</h3>
+<ol class="missions">
+<li>La première résistance, à Kivunda.</li>
+<li>Protéger les habitants.</li>
+<li>Le char et la maison.</li>
+<li>Le refus d'abandonner.</li>
+<li>Le réveil.</li>
+<li>La fuite sans fin.</li>
+<li>Les hommes qui restent.</li>
+<li>La zone de regroupement.</li>
+<li>Les portes de l'église, à Mabila.</li>
+<li>Sous les tentes, dans les camps de déplacés.</li>
+<li>Traverser Goma.</li>
+<li>La voix sur la colline, à Pinga.</li>
+<li>La dernière barque, à Minova.</li>
+</ol>
+<h3>Dans le jeu</h3>
 <ul>
-<li><b>Mission 01 : Kivunda.</b> Libérer le village des combattants du M23.</li>
-<li><b>Mission 02 : Mabila.</b> Un village en feu, sous un ciel de fumée : libérer Mabila sans toucher aux habitants.</li>
-<li><b>Mission 03 : camps de déplacés</b> à l'ouest de Goma.</li>
-<li><b>Mission 04 : Goma</b> sous tension.</li>
-<li><b>Mission 05 : hauteurs de Pinga.</b></li>
-<li><b>Mission 06 : rive du lac</b>, vers Minova.</li>
 <li>Armes : AK-47, machette, grenades. Couvert, rechargement, points de contrôle et sauvegarde.</li>
 <li>Voix en lingala et en français, sous-titres, musique et hymne national.</li>
 </ul></section>
 
 <section id="images"><h2>Images du jeu</h2>
 <div class="grille">
-<figure><img src="images/kivunda.jpg" width="960" height="544" alt="Kivunda" loading="lazy"><figcaption>Mission 01 : Kivunda</figcaption></figure>
-<figure><img src="images/mabila.jpg" width="960" height="544" alt="Mabila" loading="lazy"><figcaption>Mission 02 : Mabila</figcaption></figure>
+<figure><img src="images/kivunda.jpg" width="960" height="544" alt="Kivunda" loading="lazy"><figcaption>Kivunda</figcaption></figure>
+<figure><img src="images/mabila.jpg" width="960" height="544" alt="Mabila" loading="lazy"><figcaption>Mabila</figcaption></figure>
 <figure><img src="images/combat.jpg" width="960" height="544" alt="Combat" loading="lazy"><figcaption>Rechargement et interface de combat</figcaption></figure>
 </div></section>
 
@@ -117,10 +131,15 @@ footer{border-top:1px solid var(--trait);padding:26px 0 calc(26px + env(safe-are
 <p>Choisissez la version la plus récente, ou revenez à une version précédente.</p>
 <!-- Une version = un <li>. La plus récente en premier. Voir README.md pour en publier une nouvelle. -->
 <ul class="versions">
-<li><div><h3>Version du 21 décembre 2026, la plus récente</h3>
-<p>6 missions. Les villes et les villages ont chacun leur propre aspect.</p>
+<li><div><h3>Version du 24 décembre 2026, la plus récente</h3>
+<p>13 missions. Combattants du M23 plus nombreux, aux tenues variées, au fusil ou à la machette. Nouveaux décors, ciel et lumière, nouveau modèle de Patrick, visée revue.</p>
+<p class="note">Attention&nbsp;: cette version montre des scènes de guerre très violentes (coups de machette, sang).</p>
+<p class="note">Fichier .zip, 87 Mo</p></div>
+<a class="btn" href="telechargement/MAKILA_PSP_2026-12-24.zip" download aria-label="Télécharger la version du 24 décembre 2026">Télécharger</a></li>
+<li><div><h3>Version du 21 décembre 2026, 6&nbsp;missions</h3>
+<p>Les villes et les villages ont chacun leur propre aspect.</p>
 <p class="note">Fichier .zip, 63 Mo</p></div>
-<a class="btn" href="telechargement/MAKILA_PSP.zip" download aria-label="Télécharger la version du 21 décembre 2026">Télécharger</a></li>
+<a class="btn second" href="telechargement/MAKILA_PSP.zip" download aria-label="Télécharger la version du 21 décembre 2026">Télécharger</a></li>
 <li><div><h3>Version du 20 décembre 2026, 6&nbsp;missions</h3>
 <p>Première version avec les camps, Goma, Pinga et la rive du lac.</p>
 <p class="note">Fichier .zip, 63 Mo</p></div>
