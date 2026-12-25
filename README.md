@@ -7,8 +7,12 @@ Les versions compilées du jeu sont dans `telechargement/` ; la plus récente es
 
 Licence privée, tous droits réservés : voir [LICENCE.txt](LICENCE.txt). Ce dépôt est public pour distribuer le jeu, pas pour autoriser la réutilisation de son contenu. Les éléments d'autres auteurs sont dans [CREDITS.md](CREDITS.md).
 
+## Publier les versions du jeu dans les Releases
+
+Onglet Actions > « Publier les versions du jeu » > Run workflow. Le script `.github/publier.sh` crée les Releases qui manquent, d'après `.github/versions.tsv`. Aucune clé n'est nécessaire.
+
 ## Publier une nouvelle version du jeu
 
-1. Ajouter le nouveau zip dans `telechargement/` sous un nom daté, par exemple `MAKILA_PSP_AAAA-MM-JJ.zip`. Y mettre `MAKILA/LICENCE.txt` et `MAKILA/CREDITS.txt` (copie de `CREDITS.md`). Ne pas supprimer ni remplacer les anciens. GitHub refuse les fichiers de plus de 100 Mio (104 857 600 octets) : au-delà, joindre le zip à une Release de ce dépôt (2 Go au plus) et faire pointer le bouton vers elle.
+1. Ajouter le nouveau zip dans `telechargement/` sous un nom daté, par exemple `MAKILA_PSP_AAAA-MM-JJ.zip`. Y mettre `MAKILA/LICENCE.txt` et `MAKILA/CREDITS.txt` (copie de `CREDITS.md`). Ne pas supprimer ni remplacer les anciens. GitHub refuse les fichiers de plus de 100 Mio (104 857 600 octets) : au-delà, déposer le zip en morceaux dans la branche `morceaux` (voir `.github/publier.sh`). Ajouter une ligne à la fin de `.github/versions.tsv`.
 2. Dans `index.html`, section « Télécharger » : mettre la nouvelle version en tête, et déplacer l'ancienne en premier dans « Versions précédentes » (bouton `btn second`).
 3. Mettre à jour le lien et la taille du bouton d'accueil, et la liste des missions si elle change.

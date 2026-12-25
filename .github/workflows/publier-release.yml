@@ -1,0 +1,22 @@
+# Publie les versions du jeu dans les Releases de ce dépôt (2 Go au plus par fichier). Aucune clé à créer.
+# Publier : onglet Actions > Publier les versions du jeu > Run workflow. Rien n'est publié sans ce bouton.
+name: Publier les versions du jeu
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/**']
+permissions:
+  contents: write
+concurrency:
+  group: publier-release
+jobs:
+  releases:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier les zips, puis publier si le bouton a été utilisé
+        run: bash .github/publier.sh ${{ github.event_name == 'workflow_dispatch' && 'publier' || 'essai' }}
