@@ -25,5 +25,11 @@
       "destination": "https://github.com/David-kini/makila-web/releases/download/2026-12-20-2-missions/MAKILA_PSP_2026-12-20_2-missions.zip",
       "permanent": false
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/contenus/:f",
+      "destination": "/api/contenus?f=:f"
+    }
   ]
 }
