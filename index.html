@@ -74,6 +74,7 @@ main .versions{max-width:none;list-style:none;padding:0;margin:0 0 18px;border:1
 .versions li{display:grid;gap:14px;margin:0;padding:20px;border-top:1px solid var(--trait)}
 .versions li:first-child{border-top:0;background:var(--panneau)}
 .versions p{margin:0}
+main .anciennes li:first-child{background:none}
 .versions .note{margin-top:6px}
 @media(min-width:700px){.versions li{grid-template-columns:1fr 220px;align-items:center;gap:28px}.versions .btn{width:100%}}
 
@@ -90,7 +91,7 @@ footer{border-top:1px solid var(--trait);padding:26px 0 calc(26px + env(safe-are
 <div class="hero" id="haut"><div class="c">
 <img src="images/affiche.jpg" width="900" height="600" alt="Affiche : Guerre à l'est de la RDC">
 <div><h1>MAKILA</h1><p class="sous">L'Est n'oublie pas</p>
-<div class="actions"><a class="btn" href="telechargement/MAKILA_PSP_2026-12-24.zip" download>Télécharger le jeu (87 Mo)</a><a class="btn second" href="#telecharger">Autres versions</a></div>
+<div class="actions"><a class="btn" href="telechargement/MAKILA_PSP_2026-12-25.zip" download>Télécharger le jeu (104 Mo)</a><a class="btn second" href="#telecharger">Autres versions</a></div>
 <p class="note">Version d'essai pour PSP et PPSSPP<span class="nb" hidden> · <b data-total>0</b> téléchargements</span></p></div>
 </div></div>
 
@@ -116,6 +117,8 @@ footer{border-top:1px solid var(--trait);padding:26px 0 calc(26px + env(safe-are
 </ol>
 <h3>Dans le jeu</h3>
 <ul>
+<li>À plusieurs, sur le même Wi-Fi : duel à deux dans sept lieux, ou défense de Goma de 2 à 4 joueurs. Ce mode est encore à l'essai.</li>
+<li>Trois niveaux de difficulté : facile, normal, difficile.</li>
 <li>Armes : AK-47, machette, grenades. Couvert, rechargement, points de contrôle et sauvegarde.</li>
 <li>Voix en lingala et en français, sous-titres, musique et hymne national.</li>
 </ul></section>
@@ -123,19 +126,28 @@ footer{border-top:1px solid var(--trait);padding:26px 0 calc(26px + env(safe-are
 <section id="images"><h2>Images du jeu</h2>
 <div class="grille">
 <figure><img src="images/kivunda.jpg" width="960" height="544" alt="Kivunda" loading="lazy"><figcaption>Kivunda</figcaption></figure>
+<figure><img src="images/goma.jpg" width="960" height="544" alt="Une rue de Goma" loading="lazy"><figcaption>Goma, mission 11</figcaption></figure>
+<figure><img src="images/duel.jpg" width="960" height="544" alt="Duel entre deux joueurs" loading="lazy"><figcaption>Duel sur le même Wi-Fi</figcaption></figure>
 <figure><img src="images/mabila.jpg" width="960" height="544" alt="Mabila" loading="lazy"><figcaption>Mabila</figcaption></figure>
 <figure><img src="images/combat.jpg" width="960" height="544" alt="Combat" loading="lazy"><figcaption>Rechargement et interface de combat</figcaption></figure>
 </div></section>
 
 <section id="telecharger"><h2>Télécharger</h2>
-<p>Choisissez la version la plus récente, ou revenez à une version précédente.</p>
 <!-- Une version = un <li>. La plus récente en premier. Voir README.md pour en publier une nouvelle. -->
 <ul class="versions">
-<li><div><h3>Version du 24 décembre 2026, la plus récente</h3>
-<p>13 missions. Combattants du M23 plus nombreux, aux tenues variées, au fusil ou à la machette. Nouveaux décors, ciel et lumière, nouveau modèle de Patrick, visée revue.</p>
+<li><div><h3>Version du 25 décembre 2026, la plus récente</h3>
+<p>13 missions, et un mode à plusieurs sur le même Wi-Fi. Goma, Mabila, Pinga, les camps et la rive du lac sont repeints. Foule en ville, maisons ouvertes, trois niveaux de difficulté et repères vers l'objectif.</p>
+<p class="note">Attention&nbsp;: cette version montre des scènes de guerre très violentes (coups de machette, sang).</p>
+<p class="note">Fichier .zip, 104 Mo</p></div>
+<a class="btn" href="telechargement/MAKILA_PSP_2026-12-25.zip" download aria-label="Télécharger la version du 25 décembre 2026">Télécharger</a></li>
+</ul>
+<h3>Versions précédentes</h3>
+<ul class="versions anciennes">
+<li><div><h3>Version du 24 décembre 2026, 13&nbsp;missions</h3>
+<p>Combattants du M23 plus nombreux, aux tenues variées, au fusil ou à la machette. Nouveaux décors, ciel et lumière, nouveau modèle de Patrick, visée revue.</p>
 <p class="note">Attention&nbsp;: cette version montre des scènes de guerre très violentes (coups de machette, sang).</p>
 <p class="note">Fichier .zip, 87 Mo</p></div>
-<a class="btn" href="telechargement/MAKILA_PSP_2026-12-24.zip" download aria-label="Télécharger la version du 24 décembre 2026">Télécharger</a></li>
+<a class="btn second" href="telechargement/MAKILA_PSP_2026-12-24.zip" download aria-label="Télécharger la version du 24 décembre 2026">Télécharger</a></li>
 <li><div><h3>Version du 21 décembre 2026, 6&nbsp;missions</h3>
 <p>Les villes et les villages ont chacun leur propre aspect.</p>
 <p class="note">Fichier .zip, 63 Mo</p></div>
@@ -160,7 +172,15 @@ footer{border-top:1px solid var(--trait);padding:26px 0 calc(26px + env(safe-are
 </div><div class="pas"><h3>Sur une PSP</h3>
 <ul><li>Copiez le dossier <i>MAKILA</i> dans <i>PSP/GAME/</i> de la carte mémoire.</li>
 <li>Le jeu demande une PSP avec 52 Mo de mémoire (PSP-2000, 3000 ou Go) ; la PSP-1000 n'est pas prise en charge.</li></ul></div></div>
-<p class="note">Les commandes sont affichées dans les menus et peuvent évoluer. En général : stick pour avancer, L pour viser, R pour tirer, SELECT pour changer d'arme, START pour la pause.</p></section>
+<div class="deux"><div class="pas"><h3>Jouer à plusieurs</h3>
+<ul><li>Installez la même version sur chaque appareil, tous sur le même <span style="white-space:nowrap">Wi-Fi</span>.</li>
+<li>Dans PPSSPP, ouvrez Réglages, puis Réseau, et activez le réseau (WLAN).</li>
+<li>Dans le jeu, choisissez JOUER EN LIGNE, puis créez une salle ou rejoignez celle qui apparaît.</li></ul>
+</div><div class="pas"><h3>Commandes</h3>
+<ul><li>Stick : avancer. L : viser. R : tirer.</li>
+<li>Croix directionnelle : haut pour changer d'arme, bas pour s'accroupir, gauche ou droite pour la fiche des armes.</li>
+<li>SELECT : recharger. START : pause.</li></ul></div></div>
+<p class="note">Ces commandes sont celles de la version du 25 décembre.</p></section>
 
 <section id="createur"><h2>Créateur</h2>
 <p><b>David Kini</b> est le créateur et le développeur de MAKILA. Cette version est un essai&nbsp;: vos retours sont les bienvenus.</p>
