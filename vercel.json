@@ -1,10 +1,29 @@
 {
-  "headers": [
+  "redirects": [
     {
-      "source": "/telechargement/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
-      ]
+      "source": "/telechargement/MAKILA_PSP_2026-12-25.zip",
+      "destination": "https://github.com/David-kini/makila-web/releases/download/2026-12-25/MAKILA_PSP_2026-12-25.zip",
+      "permanent": false
+    },
+    {
+      "source": "/telechargement/MAKILA_PSP_2026-12-24.zip",
+      "destination": "https://github.com/David-kini/makila-web/releases/download/2026-12-24/MAKILA_PSP_2026-12-24.zip",
+      "permanent": false
+    },
+    {
+      "source": "/telechargement/MAKILA_PSP.zip",
+      "destination": "https://github.com/David-kini/makila-web/releases/download/2026-12-21/MAKILA_PSP.zip",
+      "permanent": false
+    },
+    {
+      "source": "/telechargement/anciennes/MAKILA_PSP_2026-12-20_6-missions.zip",
+      "destination": "https://github.com/David-kini/makila-web/releases/download/2026-12-20-6-missions/MAKILA_PSP_2026-12-20_6-missions.zip",
+      "permanent": false
+    },
+    {
+      "source": "/telechargement/anciennes/MAKILA_PSP_2026-12-20_2-missions.zip",
+      "destination": "https://github.com/David-kini/makila-web/releases/download/2026-12-20-2-missions/MAKILA_PSP_2026-12-20_2-missions.zip",
+      "permanent": false
     }
   ]
 }

@@ -6,6 +6,7 @@ set -euo pipefail
 derniere=$(tail -n 1 .github/versions.tsv | cut -f1)
 while IFS=$'\t' read -r etiquette fichier titre notes; do
   nom=$(basename "$fichier")
+  if [ "${1:-}" = publier ] && gh release view "$etiquette" >/dev/null 2>&1; then echo "Déjà publiée : $etiquette"; continue; fi
   if [ ! -f "$fichier" ]; then
     git fetch -q --depth 1 origin morceaux
     rm -rf /tmp/morceaux && mkdir -p /tmp/morceaux
@@ -19,7 +20,6 @@ while IFS=$'\t' read -r etiquette fichier titre notes; do
     echo "::error::Fichiers inattendus dans $nom (listés ci-dessus)"; exit 1
   fi
   if [ "${1:-}" != publier ]; then echo "Essai : $etiquette, $(stat -c %s "$fichier") octets"; continue; fi
-  if gh release view "$etiquette" >/dev/null 2>&1; then echo "Déjà publiée : $etiquette"; continue; fi
   latest=false; [ "$etiquette" = "$derniere" ] && latest=true
   gh release create "$etiquette" "$fichier" --title "$titre" --latest=$latest --target "$GITHUB_SHA" \
     --notes "$notes"$'\n\nTous droits réservés à David Kini (voir LICENCE.txt). Les archives « Source code » ajoutées par GitHub contiennent seulement la page du site, pas le code du jeu.' </dev/null
