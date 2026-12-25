@@ -3,8 +3,12 @@
 Site statique de présentation et de téléchargement de MAKILA, jeu PSP / PPSSPP créé par David Kini.
 Les versions compilées du jeu sont dans `telechargement/` ; la plus récente est `MAKILA_PSP_2026-12-25.zip` (aucun code source : ce dépôt est public). Vercel publie le site tel quel.
 
+## Licence
+
+Licence privée, tous droits réservés : voir [LICENCE.txt](LICENCE.txt). Ce dépôt est public pour distribuer le jeu, pas pour autoriser la réutilisation de son contenu. Les éléments d'autres auteurs sont dans [CREDITS.md](CREDITS.md).
+
 ## Publier une nouvelle version du jeu
 
-1. Ajouter le nouveau zip dans `telechargement/` sous un nom daté, par exemple `MAKILA_PSP_AAAA-MM-JJ.zip`. Ne pas supprimer ni remplacer les anciens. GitHub refuse les fichiers de plus de 100 Mio (104 857 600 octets) : au-delà, joindre le zip à une Release de ce dépôt (2 Go au plus) et faire pointer le bouton vers elle.
+1. Ajouter le nouveau zip dans `telechargement/` sous un nom daté, par exemple `MAKILA_PSP_AAAA-MM-JJ.zip`. Y mettre `MAKILA/LICENCE.txt` et `MAKILA/CREDITS.txt` (copie de `CREDITS.md`). Ne pas supprimer ni remplacer les anciens. GitHub refuse les fichiers de plus de 100 Mio (104 857 600 octets) : au-delà, joindre le zip à une Release de ce dépôt (2 Go au plus) et faire pointer le bouton vers elle.
 2. Dans `index.html`, section « Télécharger » : mettre la nouvelle version en tête, et déplacer l'ancienne en premier dans « Versions précédentes » (bouton `btn second`).
 3. Mettre à jour le lien et la taille du bouton d'accueil, et la liste des missions si elle change.

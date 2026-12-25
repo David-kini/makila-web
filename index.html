@@ -60,6 +60,8 @@ h2{font:700 clamp(24px,5vw,30px)/1.2 var(--sans);color:var(--titre);margin:0 0 1
 h3{font:700 18px/1.35 var(--sans);color:var(--sable);margin:0 0 8px}
 p{margin:0 0 14px}
 ul,ol{padding-left:22px;margin:0 0 14px}li{margin-bottom:8px}
+.note+h3{margin-top:28px}
+.versions .note+h3{margin-top:0}
 figure{margin:0}
 .grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
 .grille img{width:100%;height:auto;display:block;border:1px solid var(--trait)}
@@ -78,6 +80,7 @@ main .anciennes li:first-child{background:none}
 .versions .note{margin-top:6px}
 @media(min-width:700px){.versions li{grid-template-columns:1fr 220px;align-items:center;gap:28px}.versions .btn{width:100%}}
 
+footer a{color:inherit}
 footer{border-top:1px solid var(--trait);padding:26px 0 calc(26px + env(safe-area-inset-bottom));font:14px var(--sans);color:var(--doux)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -184,9 +187,12 @@ footer{border-top:1px solid var(--trait);padding:26px 0 calc(26px + env(safe-are
 
 <section id="createur"><h2>Créateur</h2>
 <p><b>David Kini</b> est le créateur et le développeur de MAKILA. Cette version est un essai&nbsp;: vos retours sont les bienvenus.</p>
-<p class="note">Les crédits (modèles, textures, sons) sont dans <a href="https://github.com/David-kini/makila-web/blob/main/CREDITS.md">la page des crédits</a> et dans le fichier CREDITS_SONS.txt du zip.</p></section>
+<p class="note">Les crédits (modèles, textures, sons) sont dans <a href="https://github.com/David-kini/makila-web/blob/main/CREDITS.md">la page des crédits</a> et dans les fichiers CREDITS du zip.</p>
+<h3>Licence privée, tous droits réservés</h3>
+<p>Vous pouvez télécharger le jeu et y jouer gratuitement. Il est interdit de copier ou de réutiliser ses villes, ses personnages, ses missions, son code et ses outils sans l'accord écrit de David Kini. Les éléments d'autres auteurs gardent leur propre licence.</p>
+<p><a href="LICENCE.txt">Lire la licence complète</a></p></section>
 </main>
-<footer><div class="c">© David Kini · MAKILA, version d'essai</div></footer>
+<footer><div class="c">© 2026 David Kini · Tous droits réservés · <a href="LICENCE.txt">Licence</a></div></footer>
 <script>
 (function(){
   var menu=document.querySelector('.menu'),nav=document.getElementById('nav');
