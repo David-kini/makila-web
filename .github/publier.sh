@@ -16,7 +16,7 @@ while IFS=$'\t' read -r etiquette fichier titre notes; do
     fichier="/tmp/$nom"
   fi
   unzip -tq "$fichier"
-  if unzip -Z1 "$fichier" | grep -vE '(/|EBOOT\.PBP|\.mkw|\.mkm|\.bin|\.raw|\.txt|/contenus\.cfg)$'; then
+  if unzip -Z1 "$fichier" | grep -vE '(/|EBOOT\.PBP|\.mkw|\.mkm|\.bin|\.raw|\.txt|/contenus\.cfg|/data/livre/[0-9a-f]{64}|/data/.*\.json)$'; then
     echo "::error::Fichiers inattendus dans $nom (listés ci-dessus)"; exit 1
   fi
   if [ "${1:-}" != publier ]; then echo "Essai : $etiquette, $(stat -c %s "$fichier") octets"; continue; fi
